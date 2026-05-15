@@ -1,0 +1,11 @@
+Python is a programming language used for software development, artificial intelligence, automation, and web development.
+
+RAG stands for Retrieval Augmented Generation. It combines information retrieval with AI generated responses.
+
+Artificial Intelligence is the simulation of human intelligence using machines and software.
+
+Machine Learning is a branch of AI that allows systems to learn from data.
+
+Cloud Computing provides computing services like storage and servers over the internet.
+
+Nova is a voice-controlled desktop assistant developed using Python.
